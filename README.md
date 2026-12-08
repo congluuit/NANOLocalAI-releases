@@ -13,7 +13,7 @@ Vào trang [Releases](https://github.com/congluuit/NANOLocalAI-releases/releases
 | Hệ điều hành | File |
 | --- | --- |
 | Windows 10/11 64-bit | `NANOLocalAI_x.y.z_x64-setup.exe` (hoặc `.msi`) |
-| macOS Apple Silicon | `.dmg` (có từ các bản phát hành sau) |
+| macOS Apple Silicon | `NANOLocalAI_x.y.z_universal.dmg` |
 
 App lấy bản mới từ trang Releases này. Vào Cài đặt, bấm "Kiểm tra bản cập nhật mới": nếu có bản mới, app tải về, kiểm chữ ký rồi khởi động lại.
 
